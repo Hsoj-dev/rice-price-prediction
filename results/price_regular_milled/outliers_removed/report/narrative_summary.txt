@@ -1,0 +1,21 @@
+Evaluation Summary — price regular milled
+==================================================
+
+Best model (lowest RMSE): RF
+  MAE  = ₱1.7813/kg
+  RMSE = ₱2.8278/kg
+  MAPE = 4.13%
+  ME   = ₱+0.3005/kg
+
+Worst model (highest RMSE): HADT
+  RMSE = ₱2.8938/kg
+  MAPE = 4.40%
+
+Model Confidence Set (α=0.10): ['rf', 'xgb', 'hadt', 'naive']
+DM tests significant at 5%: 1 of 6 pairs
+
+Bias (ME) by model:
+  RF: ₱+0.3005/kg (under-predicts)
+  XGB: ₱+0.1942/kg (under-predicts)
+  NAIVE: ₱+0.1226/kg (under-predicts)
+  HADT: ₱+0.3192/kg (under-predicts)

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Presyo sa Bugas — Cebu Rice Price Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+:root{
+  --bg:#FBF7EF; --ink:#2B2420; --gold:#B8862B; --gold-deep:#8F6A20;
+  --green:#3F7A4E; --blue:#2C6E7F; --muted:#8A7F6E; --card:#FFFFFF;
+  --border:#E8DFC9; --gold-tint:#F5E9CE; --green-tint:#E3EFE4; --blue-tint:#DFEBEE;
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:'Inter',sans-serif; line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,.display{font-family:'Zilla Slab',serif;}
+.topbar{
+  background:var(--ink); color:var(--bg); padding:18px 28px;
+  display:flex; align-items:center; gap:14px; flex-wrap:wrap;
+}
+.logo-mark{width:34px; height:34px; flex-shrink:0;}
+.brand{font-family:'Zilla Slab',serif; font-weight:700; font-size:1.35rem; letter-spacing:.2px;}
+.brand small{display:block; font-family:'Inter'; font-weight:400; font-size:.68rem; letter-spacing:.12em; text-transform:uppercase; color:#D8CBA8; margin-top:1px;}
+nav{
+  display:flex; gap:2px; background:#3A332A; border-radius:10px; padding:4px;
+  margin-left:auto; flex-wrap:wrap;
+}
+nav button{
+  font-family:'Inter'; font-weight:600; font-size:.82rem; color:#D8CBA8;
+  background:transparent; border:none; padding:9px 14px; border-radius:7px;
+  cursor:pointer; transition:.15s; white-space:nowrap;
+}
+nav button:hover{color:#fff; background:#4A4236;}
+nav button.active{background:var(--gold); color:#2B2420;}
+.page{display:none; max-width:1080px; margin:0 auto; padding:36px 24px 80px;}
+.page.active{display:block; animation:fadein .25s ease;}
+@keyframes fadein{from{opacity:0; transform:translateY(6px);} to{opacity:1; transform:translateY(0);}}
+
+.eyebrow{font-size:.72rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--gold-deep); margin-bottom:8px;}
+.page h1{font-size:2.1rem; font-weight:700; margin-bottom:10px;}
+.page > .sub{color:var(--muted); font-size:1.02rem; max-width:640px; margin-bottom:32px;}
+
+.card{background:var(--card); border:1px solid var(--border); border-radius:14px; padding:24px;}
+.explainer{
+  background:var(--gold-tint); border-left:4px solid var(--gold); border-radius:0 10px 10px 0;
+  padding:16px 20px; font-size:.94rem; color:#4A3C1D; margin:20px 0;
+}
+.explainer b{color:#2B2420;}
+.explainer.blue{background:var(--blue-tint); border-color:var(--blue); color:#1B3E46;}
+.explainer.blue b{color:#122A30;}
+.explainer.green{background:var(--green-tint); border-color:var(--green); color:#264D31;}
+.explainer.green b{color:#173420;}
+
+/* Overview page */
+.hero-outlook{
+  background:linear-gradient(135deg,#2B2420 0%,#3A332A 100%); color:#fff;
+  border-radius:18px; padding:32px; display:flex; align-items:center; gap:28px; flex-wrap:wrap;
+  margin-bottom:28px;
+}
+.hero-outlook .arrow{font-size:3.2rem; line-height:1;}
+.hero-outlook .htext .eyebrow{color:#E8CE8F;}
+.hero-outlook h2{font-family:'Zilla Slab'; font-size:1.7rem; font-weight:600; margin-bottom:4px;}
+.hero-outlook p{color:#D8CBA8; font-size:.92rem; max-width:480px;}
+
+.cardgrid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-bottom:28px;}
+@media(max-width:800px){.cardgrid{grid-template-columns:1fr;}}
+.ricecard{background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px;}
+.ricecard .rtype{font-weight:700; font-size:.95rem; margin-bottom:2px;}
+.ricecard .rprice{font-family:'Zilla Slab'; font-size:2rem; font-weight:600; margin:6px 0 2px;}
+.ricecard .rtrend{font-size:.82rem; font-weight:600; display:flex; align-items:center; gap:5px;}
+.rtrend.up{color:var(--gold-deep);} .rtrend.down{color:var(--blue);} .rtrend.flat{color:var(--muted);}
+.ricecard .rnote{font-size:.78rem; color:var(--muted); margin-top:10px; padding-top:10px; border-top:1px solid var(--border);}
+
+.accuracy-strip{display:flex; gap:14px; flex-wrap:wrap;}
+.astat{flex:1; min-width:150px; background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px 18px;}
+.astat .an{font-family:'Zilla Slab'; font-size:1.5rem; font-weight:700; color:var(--green);}
+.astat .al{font-size:.76rem; color:var(--muted); text-transform:uppercase; letter-spacing:.06em; font-weight:600;}
+
+/* Filters */
+.filterbar{display:flex; gap:10px; margin-bottom:18px; flex-wrap:wrap;}
+.filterbar select{
+  font-family:'Inter'; font-weight:600; font-size:.85rem; padding:9px 14px; border-radius:9px;
+  border:1.5px solid var(--border); background:#fff; color:var(--ink); cursor:pointer;
+}
+.chart-wrap{background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; margin-bottom:20px;}
+.chart-wrap canvas{max-height:380px;}
+.legend-note{display:flex; gap:18px; font-size:.8rem; color:var(--muted); margin-top:10px; flex-wrap:wrap;}
+.legend-note span{display:inline-flex; align-items:center; gap:6px;}
+.dot{width:10px; height:10px; border-radius:50%; display:inline-block;}
+
+.two-col{display:grid; grid-template-columns:1.3fr 1fr; gap:20px;}
+@media(max-width:800px){.two-col{grid-template-columns:1fr;}}
+
+table.mtable{width:100%; border-collapse:collapse; font-size:.86rem;}
+table.mtable th{text-align:left; font-size:.72rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); padding:8px 10px; border-bottom:2px solid var(--border);}
+table.mtable td{padding:9px 10px; border-bottom:1px solid var(--border);}
+table.mtable tr:last-child td{border-bottom:none;}
+.pill{display:inline-block; padding:2px 9px; border-radius:20px; font-size:.72rem; font-weight:700;}
+.pill.better{background:var(--green-tint); color:var(--green);}
+
+/* Why This Price */
+.factor-row{display:flex; align-items:center; gap:12px; margin-bottom:10px;}
+.factor-label{width:220px; font-size:.85rem; font-weight:600; flex-shrink:0;}
+.factor-bar-track{flex:1; background:#F0E9D6; border-radius:6px; height:14px; overflow:hidden;}
+.factor-bar-fill{height:100%; border-radius:6px; background:var(--gold);}
+.factor-val{width:52px; text-align:right; font-size:.78rem; color:var(--muted); font-weight:600;}
+
+.glossary dt{font-weight:700; font-family:'Zilla Slab'; font-size:1.02rem; margin-top:18px;}
+.glossary dd{color:var(--muted); font-size:.92rem; margin:4px 0 0; max-width:640px;}
+.source-list{list-style:none;}
+.source-list li{padding:12px 0; border-bottom:1px solid var(--border); font-size:.9rem;}
+.source-list li:last-child{border-bottom:none;}
+.source-list b{display:block; margin-bottom:2px;}
+.source-list span{color:var(--muted); font-size:.84rem;}
+
+footer{text-align:center; padding:26px; color:var(--muted); font-size:.78rem;}
+
+.tabnav-mobile-hint{display:none;}
+@media(max-width:640px){
+  .topbar{flex-direction:column; align-items:flex-start;}
+  nav{width:100%; margin-left:0; overflow-x:auto;}
+}
+
+.bar-row{display:grid;grid-template-columns:190px 1fr 56px;gap:10px;align-items:center;margin:7px 0;font-size:.86rem}
+.bar-track{background:var(--gold-tint);border-radius:6px;height:14px}.bar-fill{background:var(--gold);height:14px;border-radius:6px}
+.bar-val{text-align:right;font-weight:600}
+table.mtable td.num,table.mtable th.num{text-align:right}
+.note-sm{font-size:.8rem;color:var(--muted);margin-top:10px}
+</style>
+</head>
+<body>
+
+<div class="topbar"><svg class="logo-mark" viewBox="0 0 40 40" fill="none">
+    <path d="M20 4C20 4 12 12 12 22C12 28 15.5 32 20 32C24.5 32 28 28 28 22C28 12 20 4 20 4Z" fill="#B8862B"/>
+    <path d="M20 32V37" stroke="#B8862B" stroke-width="2" stroke-linecap="round"/>
+    <path d="M20 20C20 20 16 22 15 26" stroke="#FBF7EF" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M20 20C20 20 24 22 25 26" stroke="#FBF7EF" stroke-width="1.3" stroke-linecap="round"/>
+  </svg><div class="brand">Presyo sa Bugas<small>Cebu Rice Price Dashboard &mdash; Research Prototype</small></div>
+<nav id="tabnav"><button class="active" data-page="overview">Overview</button><button data-page="history">Price History</button><button data-page="accuracy">Actual vs Predicted</button><button data-page="drivers">What the Models Used</button><button data-page="sources">Sources &amp; Definitions</button></nav></div>
+
+<div class="page active" id="page-overview"><div class="eyebrow">Dashboard Home</div><h1>Kumusta, Mag-uuma!</h1>
+<p class="sub">Where Cebu wholesale rice prices stand now, and how well our models could estimate them. This is a student research prototype.</p>
+<div class="hero-outlook"><div class="htext"><div class="eyebrow">Where prices are now</div><h2 id="ov-h">&hellip;</h2><p id="ov-p"></p></div></div>
+<div class="cardgrid" id="ov-cards"></div>
+<div class="explainer"><b>What this dashboard does, and does not do.</b> It shows past prices and tests whether models could estimate each month's price. It does <b>not</b> forecast future prices. In our tests, no model was statistically more accurate than simply assuming a month's price will equal last month's price.</div>
+<div class="accuracy-strip"><div class="astat"><div class="an">&#8369;1.79&ndash;1.90</div><div class="al">Typical error per kilo (all models)</div></div><div class="astat"><div class="an">&#8369;1.81</div><div class="al">Typical error of &ldquo;same as last month&rdquo;</div></div><div class="astat"><div class="an">No model</div><div class="al">significantly better than last month's price</div></div></div></div>
+
+<div class="page" id="page-history"><div class="eyebrow">Presyo sa Nakaraan</div><h1>Rice Price History</h1>
+<p class="sub">How Cebu wholesale rice prices have moved since 2011, by rice type. Gaps in the official record are joined by a straight line.</p>
+<div class="filterbar"><select id="hist-type"></select><select id="hist-range"><option value="all">All years (2011&ndash;2026)</option><option value="5">Last 5 years</option><option value="3">Last 3 years</option><option value="1">Last 12 months</option></select></div>
+<div class="chart-wrap"><canvas id="chart-history"></canvas></div>
+<div class="explainer blue"><b>What moved regular milled prices the most?</b> From June to December 2023, the price rose from &#8369;40.83 to &#8369;55.49 per kilo over about six months, after a major rice-exporting country restricted its exports in July 2023. Prices eased through 2024, then fell sharply in March 2025 (from &#8369;47.62 to &#8369;37.31, the biggest one-month drop on record) to a low of &#8369;30.79 in July 2025. They then rebounded to &#8369;51.01 by March 2026 (the biggest one-month rise on record was +&#8369;6.65 that month), and stood at &#8369;45.72 in July 2026.</div></div>
+
+<div class="page" id="page-accuracy"><div class="eyebrow">Gikasaligan Ba?</div><h1>Actual vs. Predicted Price</h1>
+<p class="sub">How did the models do on 38 months they had not seen (June 2023 to July 2026)? Each estimate starts from the previous month's real price and adds a small predicted change.</p>
+<div class="chart-wrap"><canvas id="chart-accuracy"></canvas><div class="legend-note"><span><i class="dot" style="background:#2B2420"></i>Actual price</span><span><i class="dot" style="background:#B8862B"></i>Last month's price (estimate for this month)</span></div></div>
+<div class="explainer"><b>Reading the chart.</b> The models' estimates (Random Forest, XGBoost, HADT) almost overlap the &ldquo;last month's price&rdquo; line, so they, too, move about a month <b>after</b> the real price. None of them saw the rise in 2023, the drop in 2025, or the rebound coming.</div>
+<div class="card"><h3>Accuracy on the 38 test months (regular milled)</h3><table class="mtable"><tr><th>Approach</th><th class="num">Avg. error (&#8369;/kg)</th><th class="num">Typical miss (RMSE)</th><th class="num">Error (%)</th><th class="num">Bias (&#8369;/kg)</th></tr>
+<tr><td>Random Forest</td><td class="num">1.80</td><td class="num">2.84</td><td class="num">4.2</td><td class="num">0.22</td></tr><tr><td>XGBoost</td><td class="num">1.79</td><td class="num">2.84</td><td class="num">4.2</td><td class="num">0.17</td></tr><tr><td>HADT</td><td class="num">1.90</td><td class="num">2.86</td><td class="num">4.4</td><td class="num">0.50</td></tr><tr><td><b>Last month's price (no model)</b></td><td class="num"><b>1.81</b></td><td class="num"><b>2.85</b></td><td class="num"><b>4.2</b></td><td class="num"><b>0.12</b></td></tr></table>
+<p class="note-sm">Bias is actual minus estimate; positive means the estimate was too low on average.</p></div>
+<div class="explainer green"><b>The honest result:</b> Random Forest and XGBoost were off by only 1&ndash;2 centavos less per kilo than &ldquo;last month's price&rdquo;, and HADT was about 9 centavos worse. Statistical tests found <b>no model significantly better</b> than last month's price. With only 38 test months, small improvements cannot be ruled out, but none was shown. The same held for well milled and premium rice:</div>
+<div class="card"><h3>Average error (&#8369;/kg) by rice type</h3><table class="mtable"><tr><th>Rice type</th><th class="num">Random Forest</th><th class="num">XGBoost</th><th class="num">HADT</th><th class="num">Last month's price</th></tr>
+<tr><td>Regular milled</td><td class="num">1.80</td><td class="num">1.79</td><td class="num">1.90</td><td class="num">1.81</td></tr><tr><td>Well milled</td><td class="num">1.47</td><td class="num">1.44</td><td class="num">1.44</td><td class="num">1.47</td></tr><tr><td>Premium</td><td class="num">1.42</td><td class="num">1.44</td><td class="num">1.46</td><td class="num">1.46</td></tr></table></div></div>
+
+<div class="page" id="page-drivers"><div class="eyebrow">Ngano Kining Presyoha?</div><h1>What the Models Used</h1>
+<p class="sub">Which information the models relied on most when estimating the monthly price change (regular milled; average share across the three models).</p>
+<div class="chart-wrap" id="drv-bars"></div>
+<div class="explainer"><b>How to read this.</b> These bars show what the models <b>used</b>, not what <b>causes</b> prices to move. Recent prices matter most because prices change slowly from month to month. Palay production is reported quarterly, so it may partly act as a seasonal marker. Rainfall and rain hours mattered least.</div></div>
+
+<div class="page" id="page-sources"><div class="eyebrow">Gigikanan &amp; Kahulugan</div><h1>Sources &amp; Definitions</h1><p class="sub">Where the data come from and what the terms mean.</p>
+<div class="card"><h3>Data used by the models</h3><table class="mtable">
+<tr><td><b>Wholesale rice prices (Cebu)</b></td><td>PSA OpenStat, monthly, January 2011 to July 2026.</td></tr>
+<tr><td><b>Rice and overall inflation</b></td><td>Ricelytics (DA-PhilRice), from PSA Consumer Price Index data for Cebu; the previous month's value was used.</td></tr>
+<tr><td><b>Palay production</b></td><td>PSA OpenStat, Cebu Province, reported quarterly and repeated across each quarter's months.</td></tr>
+<tr><td><b>Rice stocks</b></td><td>PSA OpenStat; a national figure, not Cebu-specific.</td></tr>
+<tr><td><b>Rainfall, rain hours, maximum and minimum temperature</b></td><td>Open-Meteo historical weather data for the Cebu area, summed or averaged per month.</td></tr></table>
+<p class="note-sm">Also collected but not used: average yield and harvested area (PhilRice PRiSM), fertilizer prices (FPA), humidity and wind speed (PAGASA Mactan station), soil moisture, and mean temperature, because of limited coverage, redundancy, or no gain in accuracy.</p></div>
+<div class="card" style="margin-top:16px"><h3>Definitions</h3><table class="mtable">
+<tr><td><b>Regular / Well Milled / Premium</b></td><td>Rice grades sold in Cebu markets, roughly in order of milling quality and price.</td></tr>
+<tr><td><b>Average error (MAE)</b></td><td>On average, how many pesos per kilo an estimate missed by. Lower is better.</td></tr>
+<tr><td><b>Last month's price (naive baseline)</b></td><td>The simplest guess: this month's price will equal last month's. Any model should be compared against it.</td></tr>
+<tr><td><b>Statistically significant</b></td><td>A difference too large to be explained by chance alone. None of the models passed this test against the baseline.</td></tr>
+<tr><td><b>SHAP value</b></td><td>A way of showing how much each piece of information pushed a model's estimate up or down.</td></tr>
+<tr><td><b>Test months</b></td><td>June 2023 to July 2026: months the models had not seen while learning, used to check them honestly.</td></tr></table></div>
+<div class="explainer"><b>This is a student research prototype</b>, not an official or commercial product. It does not forecast future prices and should not be used on its own for financial decisions.</div></div>
+<script>
+const DATA={"history": {"Regular Milled": {"dates": ["2011-01", "2011-02", "2011-03", "2011-04", "2011-05", "2011-06", "2011-07", "2011-08", "2011-09", "2011-10", "2011-11", "2011-12", "2012-01", "2012-02", "2012-03", "2012-04", "2012-05", "2012-06", "2012-07", "2012-08", "2012-09", "2012-10", "2012-11", "2012-12", "2013-01", "2013-02", "2013-03", "2013-04", "2013-05", "2013-06", "2013-07", "2013-08", "2013-09", "2013-10", "2013-11", "2013-12", "2014-01", "2014-02", "2014-03", "2014-04", "2014-05", "2014-06", "2014-07", "2014-08", "2014-09", "2014-10", "2014-11", "2014-12", "2015-01", "2015-02", "2015-03", "2015-04", "2015-06", "2015-07", "2015-08", "2015-09", "2015-10", "2015-11", "2015-12", "2016-01", "2016-02", "2016-03", "2016-04", "2016-05", "2016-06", "2016-07", "2016-08", "2016-09", "2016-10", "2016-11", "2016-12", "2017-01", "2017-02", "2017-03", "2017-04", "2017-05", "2017-06", "2017-07", "2017-08", "2017-09", "2017-10", "2017-11", "2017-12", "2018-01", "2018-02", "2018-03", "2018-04", "2018-05", "2018-06", "2018-07", "2018-08", "2018-09", "2018-10", "2018-11", "2018-12", "2019-01", "2019-02", "2019-03", "2019-04", "2019-05", "2019-06", "2019-07", "2019-08", "2019-09", "2019-10", "2019-12", "2020-01", "2020-03", "2020-04", "2020-05", "2020-06", "2020-07", "2020-08", "2020-09", "2020-10", "2020-11", "2020-12", "2021-01", "2021-07", "2021-08", "2021-09", "2021-10", "2021-11", "2021-12", "2022-01", "2022-02", "2022-03", "2022-04", "2022-05", "2022-06", "2022-07", "2022-08", "2022-09", "2022-10", "2022-11", "2022-12", "2023-01", "2023-02", "2023-03", "2023-04", "2023-05", "2023-06", "2023-07", "2023-08", "2023-09", "2023-10", "2023-11", "2023-12", "2024-01", "2024-02", "2024-03", "2024-04", "2024-05", "2024-06", "2024-07", "2024-08", "2024-09", "2024-10", "2024-11", "2024-12", "2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07"], "prices": [29.2, 29.0, 29.05, 29.16, 29.0, 29.0, 29.52, 30.0, 30.0, 30.08, 30.3, 30.0, 30.0, 30.0, 30.0, 29.8, 30.0, 30.0, 30.0, 30.0, 29.68, 28.9, 29.15, 29.0, 28.8, 29.0, 29.6, 29.8, 29.65, 30.52, 33.0, 33.92, 34.15, 34.0, 35.96, 37.25, 36.5, 37.0, 36.8, 37.0, 37.0, 37.75, 37.86, 37.75, 37.22, 37.12, 36.35, 36.13, 35.8, 35.05, 35.16, 35.31, 34.36, 33.95, 34.33, 34.3, 33.8, 33.35, 32.67, 32.55, 32.56, 32.56, 31.43, 33.32, 33.75, 33.13, 33.53, 33.58, 33.76, 33.76, 34.08, 33.6, 33.65, 33.73, 33.68, 33.44, 33.58, 33.64, 33.55, 33.5, 33.64, 34.0, 34.15, 34.38, 34.15, 34.2, 34.3, 34.93, 38.9, 40.15, 41.75, 44.05, 42.6, 41.63, 40.73, 40.3, 40.58, 39.6, 40.3, 39.7, 39.1, 39.3, 39.25, 39.35, 39.37, 39.28, 39.1, 38.58, 38.8, 40.45, 40.7, 41.2, 40.4, 40.96, 40.6, 40.85, 40.95, 40.95, 38.45, 38.08, 39.36, 39.25, 39.2, 39.3, 39.44, 39.76, 39.85, 39.95, 39.96, 40.1, 39.95, 40.04, 40.55, 40.55, 40.08, 39.95, 39.88, 38.78, 40.24, 41.15, 41.06, 40.83, 42.29, 46.54, 49.14, 49.35, 54.74, 55.49, 55.16, 54.93, 54.21, 53.47, 52.92, 52.79, 51.1, 49.97, 50.21, 50.17, 49.75, 49.45, 47.79, 47.62, 37.31, 33.92, 32.89, 31.41, 30.79, 31.24, 31.94, 32.3, 37.06, 41.65, 42.16, 44.36, 51.01, 48.68, 44.15, 44.95, 45.72]}, "Well Milled": {"dates": ["2011-01", "2011-02", "2011-03", "2011-04", "2011-05", "2011-06", "2011-07", "2011-08", "2011-09", "2011-10", "2011-11", "2011-12", "2012-01", "2012-02", "2012-03", "2012-04", "2012-05", "2012-06", "2012-07", "2012-08", "2012-09", "2012-10", "2012-11", "2012-12", "2013-01", "2013-02", "2013-03", "2013-04", "2013-05", "2013-06", "2013-07", "2013-08", "2013-09", "2013-10", "2013-11", "2013-12", "2014-01", "2014-02", "2014-03", "2014-04", "2014-05", "2014-06", "2014-07", "2014-08", "2014-09", "2014-10", "2014-11", "2014-12", "2015-01", "2015-02", "2015-03", "2015-04", "2015-05", "2015-06", "2015-07", "2015-08", "2015-09", "2015-10", "2015-11", "2015-12", "2016-01", "2016-02", "2016-03", "2016-04", "2016-05", "2016-06", "2016-07", "2016-08", "2016-09", "2016-10", "2016-11", "2016-12", "2017-01", "2017-02", "2017-03", "2017-04", "2017-05", "2017-06", "2017-07", "2017-08", "2017-09", "2017-10", "2017-11", "2017-12", "2018-01", "2018-02", "2018-03", "2018-04", "2018-05", "2018-06", "2018-07", "2018-08", "2018-09", "2018-10", "2018-11", "2018-12", "2019-01", "2019-02", "2019-03", "2019-04", "2019-05", "2019-06", "2019-07", "2019-08", "2019-09", "2019-10", "2019-12", "2020-01", "2020-03", "2020-04", "2020-05", "2020-06", "2020-07", "2020-08", "2020-09", "2020-10", "2020-11", "2020-12", "2021-01", "2021-07", "2021-08", "2021-09", "2021-10", "2021-11", "2021-12", "2022-01", "2022-02", "2022-03", "2022-04", "2022-05", "2022-06", "2022-07", "2022-08", "2022-09", "2022-10", "2022-11", "2022-12", "2023-01", "2023-02", "2023-03", "2023-04", "2023-05", "2023-06", "2023-07", "2023-08", "2023-09", "2023-10", "2023-11", "2023-12", "2024-01", "2024-02", "2024-03", "2024-04", "2024-05", "2024-06", "2024-07", "2024-08", "2024-09", "2024-10", "2024-11", "2024-12", "2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07"], "prices": [31.92, 31.9, 31.8, 31.84, 31.3, 31.0, 31.44, 31.65, 31.9, 32.0, 32.2, 33.0, 32.25, 32.1, 32.44, 32.2, 32.3, 32.4, 32.3, 32.0, 32.0, 31.9, 32.0, 32.0, 32.0, 32.7, 33.0, 33.0, 33.0, 33.6, 35.6, 36.72, 36.35, 36.5, 37.6, 38.75, 38.0, 38.0, 38.6, 39.45, 39.24, 39.55, 40.16, 40.35, 40.4, 40.2, 40.1, 40.18, 40.16, 39.93, 39.8, 39.6, 39.43, 39.22, 38.53, 38.42, 38.38, 38.4, 38.13, 37.51, 37.4, 37.49, 37.44, 36.63, 37.04, 37.35, 37.8, 37.7, 37.7, 37.69, 37.84, 37.95, 38.0, 38.03, 38.03, 37.95, 37.94, 37.89, 37.91, 37.88, 38.1, 37.9, 38.13, 38.15, 37.98, 37.95, 38.0, 37.89, 38.49, 40.78, 43.03, 43.6, 45.83, 45.43, 44.55, 44.3, 44.33, 44.28, 43.65, 43.3, 41.9, 41.7, 41.7, 41.53, 41.6, 41.83, 41.66, 41.5, 41.28, 41.8, 42.2, 42.58, 43.4, 43.7, 43.78, 43.7, 43.6, 44.05, 43.8, 39.95, 39.88, 40.36, 40.25, 40.48, 40.65, 41.38, 41.56, 41.65, 41.65, 41.76, 41.75, 41.8, 43.16, 41.9, 41.9, 41.96, 41.9, 42.88, 42.59, 43.32, 44.03, 44.03, 44.04, 44.67, 48.78, 51.47, 53.14, 57.83, 58.09, 57.66, 57.36, 56.13, 55.25, 54.77, 54.64, 53.3, 53.06, 53.06, 53.0, 52.96, 53.08, 53.02, 52.96, 51.06, 47.68, 46.96, 46.8, 46.3, 44.83, 44.7, 44.71, 47.81, 50.1, 51.66, 57.63, 61.81, 60.55, 53.28, 51.31, 50.94]}, "Premium": {"dates": ["2011-01", "2011-02", "2011-03", "2011-04", "2011-05", "2011-06", "2011-07", "2011-08", "2011-09", "2011-10", "2011-11", "2011-12", "2012-01", "2012-02", "2012-03", "2012-04", "2012-05", "2012-06", "2012-07", "2012-08", "2012-09", "2012-10", "2012-11", "2012-12", "2013-01", "2013-02", "2013-03", "2013-04", "2013-05", "2013-06", "2013-07", "2013-08", "2013-09", "2013-10", "2013-11", "2013-12", "2014-01", "2014-02", "2014-03", "2014-04", "2014-05", "2014-06", "2014-07", "2014-08", "2014-09", "2014-10", "2014-11", "2014-12", "2015-01", "2015-02", "2015-03", "2015-04", "2015-05", "2015-06", "2015-07", "2015-08", "2015-09", "2015-10", "2015-11", "2015-12", "2016-01", "2016-02", "2016-03", "2016-04", "2016-05", "2016-06", "2016-07", "2016-08", "2016-09", "2016-10", "2016-11", "2016-12", "2017-01", "2017-02", "2017-03", "2017-04", "2017-05", "2017-06", "2017-07", "2017-08", "2017-09", "2017-10", "2017-11", "2017-12", "2018-01", "2018-02", "2018-03", "2018-04", "2018-05", "2018-06", "2018-07", "2018-08", "2018-09", "2018-10", "2018-11", "2018-12", "2019-01", "2019-02", "2019-03", "2019-04", "2019-05", "2019-06", "2019-07", "2019-08", "2019-09", "2019-10", "2019-12", "2020-01", "2020-03", "2020-04", "2020-05", "2020-06", "2020-07", "2020-08", "2020-09", "2020-10", "2020-11", "2020-12", "2021-01", "2021-07", "2021-08", "2021-09", "2021-10", "2021-11", "2021-12", "2022-01", "2022-02", "2022-03", "2022-04", "2022-05", "2022-06", "2022-07", "2022-08", "2022-09", "2022-10", "2022-11", "2022-12", "2023-01", "2023-02", "2023-03", "2023-04", "2023-05", "2023-06", "2023-07", "2023-08", "2023-09", "2023-10", "2023-11", "2023-12", "2024-01", "2024-02", "2024-03", "2024-04", "2024-05", "2024-06", "2024-07", "2024-08", "2024-09", "2024-10", "2024-11", "2024-12", "2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07"], "prices": [38.0, 38.0, 38.0, 38.0, 38.0, 38.0, 38.0, 38.0, 38.0, 38.0, 38.9, 39.2, 39.2, 39.2, 39.2, 39.2, 39.2, 39.2, 36.6, 35.9, 36.0, 35.4, 35.4, 35.4, 35.25, 35.35, 35.4, 35.4, 36.0, 36.32, 37.6, 38.12, 37.9, 37.75, 39.64, 41.0, 40.25, 40.5, 41.04, 41.55, 42.0, 42.75, 44.46, 44.7, 44.49, 44.54, 43.88, 43.88, 43.96, 43.83, 43.64, 43.67, 43.13, 42.93, 42.93, 43.11, 43.08, 42.85, 43.35, 42.73, 42.58, 42.16, 42.38, 39.65, 40.96, 41.48, 41.47, 41.53, 41.65, 41.73, 41.73, 41.78, 41.82, 41.8, 41.68, 41.48, 41.42, 41.36, 41.33, 41.4, 41.85, 42.08, 43.0, 43.1, 43.05, 43.13, 43.25, 43.73, 44.47, 46.15, 46.75, 47.58, 49.05, 49.0, 47.28, 47.55, 48.18, 48.25, 47.3, 46.46, 44.93, 45.63, 44.83, 45.18, 45.28, 44.83, 44.46, 45.07, 45.4, 46.4, 46.13, 46.75, 47.4, 48.0, 48.54, 47.65, 47.45, 48.35, 47.9, 43.95, 44.36, 44.32, 44.4, 45.24, 45.43, 45.29, 45.44, 45.6, 45.55, 45.72, 45.75, 45.7, 45.8, 45.85, 46.05, 45.68, 45.7, 46.0, 45.86, 46.73, 47.4, 47.4, 47.4, 47.57, 51.59, 53.2, 54.24, 60.1, 60.2, 59.92, 59.44, 58.76, 58.1, 57.66, 57.28, 54.96, 54.25, 54.73, 54.77, 54.28, 54.96, 54.87, 54.8, 52.86, 49.64, 48.97, 48.78, 48.18, 47.05, 46.95, 47.0, 49.55, 52.4, 53.8, 59.53, 63.63, 62.58, 55.43, 53.53, 53.36]}}, "drivers": [["Recent price history (last 1–3 months)", 31.0], ["Palay production", 20.6], ["Rice inflation (prior month)", 10.2], ["Rice contribution to inflation (prior month)", 9.0], ["National rice stocks", 7.3], ["Overall inflation (prior month)", 7.2], ["Maximum temperature", 6.2], ["Minimum temperature", 4.0], ["Rainfall", 2.4], ["Rain hours", 2.2]]};
+const TYPES=['Regular Milled','Well Milled','Premium'],COLORS={'Regular Milled':'#B8862B','Well Milled':'#2C6E7F','Premium':'#3F7A4E'};
+const ALL=(()=>{const o=[];let y=2011,m=1;for(;;){const k=y+'-'+String(m).padStart(2,'0');o.push(k);if(k==='2026-07')break;if(++m>12){m=1;y++}}return o})();
+const series=t=>{const mp=Object.fromEntries(DATA.history[t].dates.map((d,i)=>[d,DATA.history[t].prices[i]]));return ALL.map(d=>mp[d]??null)};
+document.querySelectorAll('#tabnav button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#tabnav button').forEach(x=>x.classList.remove('active'));document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));b.classList.add('active');document.getElementById('page-'+b.dataset.page).classList.add('active')}));
+const sel=document.getElementById('hist-type');TYPES.forEach(t=>{const o=document.createElement('option');o.value=t;o.textContent=t;sel.appendChild(o)});
+const fmt=(v,s)=>(v>=0?'+':'\u2212')+'\u20B1'+Math.abs(v).toFixed(2);
+(function(){const g=document.getElementById('ov-cards');TYPES.forEach(t=>{const s=series(t),n=s.length-1,last=s[n],p1=s[n-1],p6=s[n-6];const d=last-p1;const cls=d>0.3?'up':d<-0.3?'down':'flat',ar=d>0.3?'&#8599;':d<-0.3?'&#8600;':'&#8594;';
+g.insertAdjacentHTML('beforeend','<div class="ricecard"><div class="rtype" style="color:'+COLORS[t]+'">'+t+'</div><div class="rprice">&#8369;'+last.toFixed(2)+'</div><div class="rtrend '+cls+'">'+ar+' '+fmt(d)+' vs. June 2026</div><div class="rnote">July 2026 actual price per kilo &middot; '+fmt(last-p6)+' over the last 6 months</div></div>')});
+const r=series('Regular Milled'),n=r.length-1;document.getElementById('ov-h').textContent='\u20B1'+r[n].toFixed(2)+' per kilo (regular milled, July 2026)';
+document.getElementById('ov-p').textContent='Latest known wholesale price in Cebu. It was \u20B1'+r[n-1].toFixed(2)+' in June and \u20B1'+r[n-6].toFixed(2)+' in January 2026.'})();
+let hc;function rh(){const t=sel.value,rg=document.getElementById('hist-range').value;let L=ALL,S=series(t);if(rg!=='all'){const k=parseInt(rg)*12;L=L.slice(-k);S=S.slice(-k)}if(hc)hc.destroy();
+hc=new Chart(document.getElementById('chart-history'),{type:'line',data:{labels:L,datasets:[{label:t,data:S,borderColor:COLORS[t],backgroundColor:COLORS[t]+'22',fill:true,tension:.25,pointRadius:0,borderWidth:2.5,spanGaps:true}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{title:{display:true,text:'\u20B1 per kilo'}},x:{ticks:{maxTicksLimit:12}}}}})}
+sel.addEventListener('change',rh);document.getElementById('hist-range').addEventListener('change',rh);rh();
+(function(){const s=series('Regular Milled'),i0=ALL.indexOf('2023-06');const L=ALL.slice(i0),A=s.slice(i0),N=s.slice(i0-1,s.length-1);
+new Chart(document.getElementById('chart-accuracy'),{type:'line',data:{labels:L,datasets:[{label:'Actual',data:A,borderColor:'#2B2420',pointRadius:0,borderWidth:2.5,tension:.2},{label:"Last month's price",data:N,borderColor:'#B8862B',pointRadius:0,borderWidth:2.5,borderDash:[5,3],tension:.2}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{title:{display:true,text:'\u20B1 per kilo'}},x:{ticks:{maxTicksLimit:14}}}}})})();
+(function(){const mx=Math.max(...DATA.drivers.map(d=>d[1]));document.getElementById('drv-bars').innerHTML=DATA.drivers.map(d=>'<div class="bar-row"><div>'+d[0]+'</div><div class="bar-track"><div class="bar-fill" style="width:'+(d[1]/mx*100).toFixed(0)+'%"></div></div><div class="bar-val">'+d[1].toFixed(0)+'%</div></div>').join('')})();
+</script>
+</body>
+</html>

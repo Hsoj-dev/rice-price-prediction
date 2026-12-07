@@ -1,0 +1,118 @@
+{
+  "metrics": {
+    "MAE": {
+      "RF": 1.781349,
+      "XGB": 1.778287,
+      "NAIVE": 1.808421,
+      "HADT": 1.913156
+    },
+    "RMSE": {
+      "RF": 2.827836,
+      "XGB": 2.838103,
+      "NAIVE": 2.846665,
+      "HADT": 2.893827
+    },
+    "MAPE": {
+      "RF": 4.134214,
+      "XGB": 4.126132,
+      "NAIVE": 4.218339,
+      "HADT": 4.402996
+    },
+    "ME": {
+      "RF": 0.300544,
+      "XGB": 0.194195,
+      "NAIVE": 0.122632,
+      "HADT": 0.319218
+    }
+  },
+  "mcs_set": [
+    "rf",
+    "xgb",
+    "hadt",
+    "naive"
+  ],
+  "eliminated": [],
+  "mcs_p_values": {
+    "hadt": 0.699
+  },
+  "directional_accuracy": [
+    {
+      "model": "rf",
+      "min_move_php": 0.0,
+      "months_scored": 38,
+      "hits": 24,
+      "hit_rate_pct": 63.1579,
+      "ci95_low_pct": 47.284,
+      "ci95_high_pct": 76.6158,
+      "p_value_vs_50": 0.1433,
+      "majority_direction": "down",
+      "majority_guess_pct": 55.2632,
+      "momentum_pct": 81.0811
+    },
+    {
+      "model": "xgb",
+      "min_move_php": 0.0,
+      "months_scored": 38,
+      "hits": 27,
+      "hit_rate_pct": 71.0526,
+      "ci95_low_pct": 55.2429,
+      "ci95_high_pct": 82.9967,
+      "p_value_vs_50": 0.0139,
+      "majority_direction": "down",
+      "majority_guess_pct": 55.2632,
+      "momentum_pct": 81.0811
+    },
+    {
+      "model": "hadt",
+      "min_move_php": 0.0,
+      "months_scored": 38,
+      "hits": 20,
+      "hit_rate_pct": 52.6316,
+      "ci95_low_pct": 37.259,
+      "ci95_high_pct": 67.521,
+      "p_value_vs_50": 0.8714,
+      "majority_direction": "down",
+      "majority_guess_pct": 55.2632,
+      "momentum_pct": 81.0811
+    },
+    {
+      "model": "rf",
+      "min_move_php": 0.5,
+      "months_scored": 26,
+      "hits": 15,
+      "hit_rate_pct": 57.6923,
+      "ci95_low_pct": 38.9486,
+      "ci95_high_pct": 74.4556,
+      "p_value_vs_50": 0.5572,
+      "majority_direction": "up",
+      "majority_guess_pct": 50.0,
+      "momentum_pct": 88.4615
+    },
+    {
+      "model": "xgb",
+      "min_move_php": 0.5,
+      "months_scored": 26,
+      "hits": 18,
+      "hit_rate_pct": 69.2308,
+      "ci95_low_pct": 50.0117,
+      "ci95_high_pct": 83.4987,
+      "p_value_vs_50": 0.0755,
+      "majority_direction": "up",
+      "majority_guess_pct": 50.0,
+      "momentum_pct": 88.4615
+    },
+    {
+      "model": "hadt",
+      "min_move_php": 0.5,
+      "months_scored": 26,
+      "hits": 13,
+      "hit_rate_pct": 50.0,
+      "ci95_low_pct": 32.0606,
+      "ci95_high_pct": 67.9394,
+      "p_value_vs_50": 1.0,
+      "majority_direction": "up",
+      "majority_guess_pct": 50.0,
+      "momentum_pct": 88.4615
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+Rice Type,Model,Metric,Value
+Regular Milled,XGBoost,RMSE,2.8149
+Regular Milled,XGBoost,MAE,1.7733
+Regular Milled,XGBoost,MAPE,4.127
+Regular Milled,XGBoost,R2,0.8685
+Regular Milled,Naive (no change),RMSE,2.8467
+Regular Milled,Naive (no change),MAE,1.8084
+Regular Milled,Naive (no change),MAPE,4.2183
+Regular Milled,Naive (no change),R2,0.8656
+Well Milled,HADT,RMSE,2.2728
+Well Milled,HADT,MAE,1.4355
+Well Milled,HADT,MAPE,2.7138
+Well Milled,HADT,R2,0.7546
+Well Milled,Naive (no change),RMSE,2.2995
+Well Milled,Naive (no change),MAE,1.465
+Well Milled,Naive (no change),MAPE,2.7738
+Well Milled,Naive (no change),R2,0.7488
+Premium,Random Forest,RMSE,2.3066
+Premium,Random Forest,MAE,1.406
+Premium,Random Forest,MAPE,2.5413
+Premium,Random Forest,R2,0.7392
+Premium,Naive (no change),RMSE,2.2996
+Premium,Naive (no change),MAE,1.4579
+Premium,Naive (no change),MAPE,2.6447
+Premium,Naive (no change),R2,0.7407

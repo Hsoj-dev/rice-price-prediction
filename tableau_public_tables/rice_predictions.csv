@@ -1,0 +1,130 @@
+Date,Rice Type,Actual Price,Predicted Price,Dataset
+2023-06,Regular Milled,40.83,41.27,Test
+2023-07,Regular Milled,42.29,40.89,Test
+2023-08,Regular Milled,46.54,42.4,Test
+2023-09,Regular Milled,49.14,46.48,Test
+2023-10,Regular Milled,49.35,48.93,Test
+2023-11,Regular Milled,54.74,49.19,Test
+2023-12,Regular Milled,55.49,54.39,Test
+2024-01,Regular Milled,55.16,55.12,Test
+2024-02,Regular Milled,54.93,54.99,Test
+2024-03,Regular Milled,54.21,55.04,Test
+2024-04,Regular Milled,53.47,54.17,Test
+2024-05,Regular Milled,52.92,53.38,Test
+2024-06,Regular Milled,52.79,52.86,Test
+2024-07,Regular Milled,51.1,52.67,Test
+2024-08,Regular Milled,49.97,51.08,Test
+2024-09,Regular Milled,50.21,49.92,Test
+2024-10,Regular Milled,50.17,49.99,Test
+2024-11,Regular Milled,49.75,49.93,Test
+2024-12,Regular Milled,49.45,49.46,Test
+2025-01,Regular Milled,47.79,49.2,Test
+2025-02,Regular Milled,47.62,47.46,Test
+2025-03,Regular Milled,37.31,47.35,Test
+2025-04,Regular Milled,33.92,37.17,Test
+2025-05,Regular Milled,32.89,33.91,Test
+2025-06,Regular Milled,31.41,32.94,Test
+2025-07,Regular Milled,30.79,31.49,Test
+2025-08,Regular Milled,31.24,30.9,Test
+2025-09,Regular Milled,31.94,31.36,Test
+2025-10,Regular Milled,32.3,32.14,Test
+2025-11,Regular Milled,37.06,32.4,Test
+2025-12,Regular Milled,41.65,37.24,Test
+2026-01,Regular Milled,42.16,41.77,Test
+2026-02,Regular Milled,44.36,42.11,Test
+2026-03,Regular Milled,51.01,44.1,Test
+2026-04,Regular Milled,48.68,50.79,Test
+2026-05,Regular Milled,44.15,48.54,Test
+2026-06,Regular Milled,44.95,44.01,Test
+2026-07,Regular Milled,45.72,44.8,Test
+2026-08,Regular Milled,,45.49,Forecast
+2026-09,Regular Milled,,45.23,Forecast
+2026-10,Regular Milled,,45.03,Forecast
+2026-11,Regular Milled,,44.78,Forecast
+2026-12,Regular Milled,,44.46,Forecast
+2023-06,Well Milled,44.04,44.2,Test
+2023-07,Well Milled,44.67,44.16,Test
+2023-08,Well Milled,48.78,44.79,Test
+2023-09,Well Milled,51.47,48.77,Test
+2023-10,Well Milled,53.14,51.4,Test
+2023-11,Well Milled,57.83,52.96,Test
+2023-12,Well Milled,58.09,57.59,Test
+2024-01,Well Milled,57.66,57.89,Test
+2024-02,Well Milled,57.36,57.48,Test
+2024-03,Well Milled,56.13,57.22,Test
+2024-04,Well Milled,55.25,56.05,Test
+2024-05,Well Milled,54.77,55.14,Test
+2024-06,Well Milled,54.64,54.72,Test
+2024-07,Well Milled,53.3,54.75,Test
+2024-08,Well Milled,53.06,53.43,Test
+2024-09,Well Milled,53.06,53.05,Test
+2024-10,Well Milled,53.0,52.89,Test
+2024-11,Well Milled,52.96,52.7,Test
+2024-12,Well Milled,53.08,52.72,Test
+2025-01,Well Milled,53.02,53.0,Test
+2025-02,Well Milled,52.96,52.97,Test
+2025-03,Well Milled,51.06,52.93,Test
+2025-04,Well Milled,47.68,50.95,Test
+2025-05,Well Milled,46.96,47.48,Test
+2025-06,Well Milled,46.8,46.86,Test
+2025-07,Well Milled,46.3,46.55,Test
+2025-08,Well Milled,44.83,46.18,Test
+2025-09,Well Milled,44.7,44.74,Test
+2025-10,Well Milled,44.71,44.69,Test
+2025-11,Well Milled,47.81,44.59,Test
+2025-12,Well Milled,50.1,47.67,Test
+2026-01,Well Milled,51.66,50.05,Test
+2026-02,Well Milled,57.63,51.74,Test
+2026-03,Well Milled,61.81,57.71,Test
+2026-04,Well Milled,60.55,61.78,Test
+2026-05,Well Milled,53.28,60.36,Test
+2026-06,Well Milled,51.31,53.09,Test
+2026-07,Well Milled,50.94,51.06,Test
+2026-08,Well Milled,,50.93,Forecast
+2026-09,Well Milled,,50.89,Forecast
+2026-10,Well Milled,,50.8,Forecast
+2026-11,Well Milled,,50.6,Forecast
+2026-12,Well Milled,,50.47,Forecast
+2023-06,Premium,47.4,47.64,Test
+2023-07,Premium,47.57,47.51,Test
+2023-08,Premium,51.59,47.66,Test
+2023-09,Premium,53.2,51.42,Test
+2023-10,Premium,54.24,52.71,Test
+2023-11,Premium,60.1,53.77,Test
+2023-12,Premium,60.2,59.6,Test
+2024-01,Premium,59.92,59.69,Test
+2024-02,Premium,59.44,59.39,Test
+2024-03,Premium,58.76,58.86,Test
+2024-04,Premium,58.1,58.19,Test
+2024-05,Premium,57.66,57.54,Test
+2024-06,Premium,57.28,57.16,Test
+2024-07,Premium,54.96,56.8,Test
+2024-08,Premium,54.25,54.53,Test
+2024-09,Premium,54.73,53.82,Test
+2024-10,Premium,54.77,54.2,Test
+2024-11,Premium,54.28,54.34,Test
+2024-12,Premium,54.96,53.83,Test
+2025-01,Premium,54.87,54.49,Test
+2025-02,Premium,54.8,54.42,Test
+2025-03,Premium,52.86,54.37,Test
+2025-04,Premium,49.64,52.39,Test
+2025-05,Premium,48.97,49.18,Test
+2025-06,Premium,48.78,48.44,Test
+2025-07,Premium,48.18,48.26,Test
+2025-08,Premium,47.05,47.72,Test
+2025-09,Premium,46.95,46.71,Test
+2025-10,Premium,47.0,46.88,Test
+2025-11,Premium,49.55,47.06,Test
+2025-12,Premium,52.4,49.42,Test
+2026-01,Premium,53.8,52.13,Test
+2026-02,Premium,59.53,53.4,Test
+2026-03,Premium,63.63,59.11,Test
+2026-04,Premium,62.58,63.17,Test
+2026-05,Premium,55.43,62.18,Test
+2026-06,Premium,53.53,54.97,Test
+2026-07,Premium,53.36,53.11,Test
+2026-08,Premium,,52.97,Forecast
+2026-09,Premium,,52.59,Forecast
+2026-10,Premium,,52.11,Forecast
+2026-11,Premium,,51.63,Forecast
+2026-12,Premium,,51.19,Forecast

@@ -1,0 +1,21 @@
+Evaluation Summary — price well milled
+==================================================
+
+Best model (lowest RMSE): HADT
+  MAE  = ₱1.4413/kg
+  RMSE = ₱2.2989/kg
+  MAPE = 2.73%
+  ME   = ₱+0.2758/kg
+
+Worst model (highest RMSE): RF
+  RMSE = ₱2.3416/kg
+  MAPE = 2.78%
+
+Model Confidence Set (α=0.10): ['rf', 'xgb', 'hadt', 'naive']
+DM tests significant at 5%: 0 of 6 pairs
+
+Bias (ME) by model:
+  HADT: ₱+0.2758/kg (under-predicts)
+  NAIVE: ₱+0.1818/kg (under-predicts)
+  XGB: ₱+0.2916/kg (under-predicts)
+  RF: ₱+0.4457/kg (under-predicts)

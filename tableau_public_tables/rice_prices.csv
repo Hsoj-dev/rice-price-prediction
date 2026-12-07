@@ -1,0 +1,540 @@
+Date,Year,Month,Rice Type,Region,Actual Price
+2011-01,2011,January,Regular Milled,Cebu,29.2
+2011-02,2011,February,Regular Milled,Cebu,29.0
+2011-03,2011,March,Regular Milled,Cebu,29.05
+2011-04,2011,April,Regular Milled,Cebu,29.16
+2011-05,2011,May,Regular Milled,Cebu,29.0
+2011-06,2011,June,Regular Milled,Cebu,29.0
+2011-07,2011,July,Regular Milled,Cebu,29.52
+2011-08,2011,August,Regular Milled,Cebu,30.0
+2011-09,2011,September,Regular Milled,Cebu,30.0
+2011-10,2011,October,Regular Milled,Cebu,30.08
+2011-11,2011,November,Regular Milled,Cebu,30.3
+2011-12,2011,December,Regular Milled,Cebu,30.0
+2012-01,2012,January,Regular Milled,Cebu,30.0
+2012-02,2012,February,Regular Milled,Cebu,30.0
+2012-03,2012,March,Regular Milled,Cebu,30.0
+2012-04,2012,April,Regular Milled,Cebu,29.8
+2012-05,2012,May,Regular Milled,Cebu,30.0
+2012-06,2012,June,Regular Milled,Cebu,30.0
+2012-07,2012,July,Regular Milled,Cebu,30.0
+2012-08,2012,August,Regular Milled,Cebu,30.0
+2012-09,2012,September,Regular Milled,Cebu,29.68
+2012-10,2012,October,Regular Milled,Cebu,28.9
+2012-11,2012,November,Regular Milled,Cebu,29.15
+2012-12,2012,December,Regular Milled,Cebu,29.0
+2013-01,2013,January,Regular Milled,Cebu,28.8
+2013-02,2013,February,Regular Milled,Cebu,29.0
+2013-03,2013,March,Regular Milled,Cebu,29.6
+2013-04,2013,April,Regular Milled,Cebu,29.8
+2013-05,2013,May,Regular Milled,Cebu,29.65
+2013-06,2013,June,Regular Milled,Cebu,30.52
+2013-07,2013,July,Regular Milled,Cebu,33.0
+2013-08,2013,August,Regular Milled,Cebu,33.92
+2013-09,2013,September,Regular Milled,Cebu,34.15
+2013-10,2013,October,Regular Milled,Cebu,34.0
+2013-11,2013,November,Regular Milled,Cebu,35.96
+2013-12,2013,December,Regular Milled,Cebu,37.25
+2014-01,2014,January,Regular Milled,Cebu,36.5
+2014-02,2014,February,Regular Milled,Cebu,37.0
+2014-03,2014,March,Regular Milled,Cebu,36.8
+2014-04,2014,April,Regular Milled,Cebu,37.0
+2014-05,2014,May,Regular Milled,Cebu,37.0
+2014-06,2014,June,Regular Milled,Cebu,37.75
+2014-07,2014,July,Regular Milled,Cebu,37.86
+2014-08,2014,August,Regular Milled,Cebu,37.75
+2014-09,2014,September,Regular Milled,Cebu,37.22
+2014-10,2014,October,Regular Milled,Cebu,37.12
+2014-11,2014,November,Regular Milled,Cebu,36.35
+2014-12,2014,December,Regular Milled,Cebu,36.13
+2015-01,2015,January,Regular Milled,Cebu,35.8
+2015-02,2015,February,Regular Milled,Cebu,35.05
+2015-03,2015,March,Regular Milled,Cebu,35.16
+2015-04,2015,April,Regular Milled,Cebu,35.31
+2015-06,2015,June,Regular Milled,Cebu,34.36
+2015-07,2015,July,Regular Milled,Cebu,33.95
+2015-08,2015,August,Regular Milled,Cebu,34.33
+2015-09,2015,September,Regular Milled,Cebu,34.3
+2015-10,2015,October,Regular Milled,Cebu,33.8
+2015-11,2015,November,Regular Milled,Cebu,33.35
+2015-12,2015,December,Regular Milled,Cebu,32.67
+2016-01,2016,January,Regular Milled,Cebu,32.55
+2016-02,2016,February,Regular Milled,Cebu,32.56
+2016-03,2016,March,Regular Milled,Cebu,32.56
+2016-04,2016,April,Regular Milled,Cebu,31.43
+2016-05,2016,May,Regular Milled,Cebu,33.32
+2016-06,2016,June,Regular Milled,Cebu,33.75
+2016-07,2016,July,Regular Milled,Cebu,33.13
+2016-08,2016,August,Regular Milled,Cebu,33.53
+2016-09,2016,September,Regular Milled,Cebu,33.58
+2016-10,2016,October,Regular Milled,Cebu,33.76
+2016-11,2016,November,Regular Milled,Cebu,33.76
+2016-12,2016,December,Regular Milled,Cebu,34.08
+2017-01,2017,January,Regular Milled,Cebu,33.6
+2017-02,2017,February,Regular Milled,Cebu,33.65
+2017-03,2017,March,Regular Milled,Cebu,33.73
+2017-04,2017,April,Regular Milled,Cebu,33.68
+2017-05,2017,May,Regular Milled,Cebu,33.44
+2017-06,2017,June,Regular Milled,Cebu,33.58
+2017-07,2017,July,Regular Milled,Cebu,33.64
+2017-08,2017,August,Regular Milled,Cebu,33.55
+2017-09,2017,September,Regular Milled,Cebu,33.5
+2017-10,2017,October,Regular Milled,Cebu,33.64
+2017-11,2017,November,Regular Milled,Cebu,34.0
+2017-12,2017,December,Regular Milled,Cebu,34.15
+2018-01,2018,January,Regular Milled,Cebu,34.38
+2018-02,2018,February,Regular Milled,Cebu,34.15
+2018-03,2018,March,Regular Milled,Cebu,34.2
+2018-04,2018,April,Regular Milled,Cebu,34.3
+2018-05,2018,May,Regular Milled,Cebu,34.93
+2018-06,2018,June,Regular Milled,Cebu,38.9
+2018-07,2018,July,Regular Milled,Cebu,40.15
+2018-08,2018,August,Regular Milled,Cebu,41.75
+2018-09,2018,September,Regular Milled,Cebu,44.05
+2018-10,2018,October,Regular Milled,Cebu,42.6
+2018-11,2018,November,Regular Milled,Cebu,41.63
+2018-12,2018,December,Regular Milled,Cebu,40.73
+2019-01,2019,January,Regular Milled,Cebu,40.3
+2019-02,2019,February,Regular Milled,Cebu,40.58
+2019-03,2019,March,Regular Milled,Cebu,39.6
+2019-04,2019,April,Regular Milled,Cebu,40.3
+2019-05,2019,May,Regular Milled,Cebu,39.7
+2019-06,2019,June,Regular Milled,Cebu,39.1
+2019-07,2019,July,Regular Milled,Cebu,39.3
+2019-08,2019,August,Regular Milled,Cebu,39.25
+2019-09,2019,September,Regular Milled,Cebu,39.35
+2019-10,2019,October,Regular Milled,Cebu,39.37
+2019-12,2019,December,Regular Milled,Cebu,39.28
+2020-01,2020,January,Regular Milled,Cebu,39.1
+2020-03,2020,March,Regular Milled,Cebu,38.58
+2020-04,2020,April,Regular Milled,Cebu,38.8
+2020-05,2020,May,Regular Milled,Cebu,40.45
+2020-06,2020,June,Regular Milled,Cebu,40.7
+2020-07,2020,July,Regular Milled,Cebu,41.2
+2020-08,2020,August,Regular Milled,Cebu,40.4
+2020-09,2020,September,Regular Milled,Cebu,40.96
+2020-10,2020,October,Regular Milled,Cebu,40.6
+2020-11,2020,November,Regular Milled,Cebu,40.85
+2020-12,2020,December,Regular Milled,Cebu,40.95
+2021-01,2021,January,Regular Milled,Cebu,40.95
+2021-07,2021,July,Regular Milled,Cebu,38.45
+2021-08,2021,August,Regular Milled,Cebu,38.08
+2021-09,2021,September,Regular Milled,Cebu,39.36
+2021-10,2021,October,Regular Milled,Cebu,39.25
+2021-11,2021,November,Regular Milled,Cebu,39.2
+2021-12,2021,December,Regular Milled,Cebu,39.3
+2022-01,2022,January,Regular Milled,Cebu,39.44
+2022-02,2022,February,Regular Milled,Cebu,39.76
+2022-03,2022,March,Regular Milled,Cebu,39.85
+2022-04,2022,April,Regular Milled,Cebu,39.95
+2022-05,2022,May,Regular Milled,Cebu,39.96
+2022-06,2022,June,Regular Milled,Cebu,40.1
+2022-07,2022,July,Regular Milled,Cebu,39.95
+2022-08,2022,August,Regular Milled,Cebu,40.04
+2022-09,2022,September,Regular Milled,Cebu,40.55
+2022-10,2022,October,Regular Milled,Cebu,40.55
+2022-11,2022,November,Regular Milled,Cebu,40.08
+2022-12,2022,December,Regular Milled,Cebu,39.95
+2023-01,2023,January,Regular Milled,Cebu,39.88
+2023-02,2023,February,Regular Milled,Cebu,38.78
+2023-03,2023,March,Regular Milled,Cebu,40.24
+2023-04,2023,April,Regular Milled,Cebu,41.15
+2023-05,2023,May,Regular Milled,Cebu,41.06
+2023-06,2023,June,Regular Milled,Cebu,40.83
+2023-07,2023,July,Regular Milled,Cebu,42.29
+2023-08,2023,August,Regular Milled,Cebu,46.54
+2023-09,2023,September,Regular Milled,Cebu,49.14
+2023-10,2023,October,Regular Milled,Cebu,49.35
+2023-11,2023,November,Regular Milled,Cebu,54.74
+2023-12,2023,December,Regular Milled,Cebu,55.49
+2024-01,2024,January,Regular Milled,Cebu,55.16
+2024-02,2024,February,Regular Milled,Cebu,54.93
+2024-03,2024,March,Regular Milled,Cebu,54.21
+2024-04,2024,April,Regular Milled,Cebu,53.47
+2024-05,2024,May,Regular Milled,Cebu,52.92
+2024-06,2024,June,Regular Milled,Cebu,52.79
+2024-07,2024,July,Regular Milled,Cebu,51.1
+2024-08,2024,August,Regular Milled,Cebu,49.97
+2024-09,2024,September,Regular Milled,Cebu,50.21
+2024-10,2024,October,Regular Milled,Cebu,50.17
+2024-11,2024,November,Regular Milled,Cebu,49.75
+2024-12,2024,December,Regular Milled,Cebu,49.45
+2025-01,2025,January,Regular Milled,Cebu,47.79
+2025-02,2025,February,Regular Milled,Cebu,47.62
+2025-03,2025,March,Regular Milled,Cebu,37.31
+2025-04,2025,April,Regular Milled,Cebu,33.92
+2025-05,2025,May,Regular Milled,Cebu,32.89
+2025-06,2025,June,Regular Milled,Cebu,31.41
+2025-07,2025,July,Regular Milled,Cebu,30.79
+2025-08,2025,August,Regular Milled,Cebu,31.24
+2025-09,2025,September,Regular Milled,Cebu,31.94
+2025-10,2025,October,Regular Milled,Cebu,32.3
+2025-11,2025,November,Regular Milled,Cebu,37.06
+2025-12,2025,December,Regular Milled,Cebu,41.65
+2026-01,2026,January,Regular Milled,Cebu,42.16
+2026-02,2026,February,Regular Milled,Cebu,44.36
+2026-03,2026,March,Regular Milled,Cebu,51.01
+2026-04,2026,April,Regular Milled,Cebu,48.68
+2026-05,2026,May,Regular Milled,Cebu,44.15
+2026-06,2026,June,Regular Milled,Cebu,44.95
+2026-07,2026,July,Regular Milled,Cebu,45.72
+2011-01,2011,January,Well Milled,Cebu,31.92
+2011-02,2011,February,Well Milled,Cebu,31.9
+2011-03,2011,March,Well Milled,Cebu,31.8
+2011-04,2011,April,Well Milled,Cebu,31.84
+2011-05,2011,May,Well Milled,Cebu,31.3
+2011-06,2011,June,Well Milled,Cebu,31.0
+2011-07,2011,July,Well Milled,Cebu,31.44
+2011-08,2011,August,Well Milled,Cebu,31.65
+2011-09,2011,September,Well Milled,Cebu,31.9
+2011-10,2011,October,Well Milled,Cebu,32.0
+2011-11,2011,November,Well Milled,Cebu,32.2
+2011-12,2011,December,Well Milled,Cebu,33.0
+2012-01,2012,January,Well Milled,Cebu,32.25
+2012-02,2012,February,Well Milled,Cebu,32.1
+2012-03,2012,March,Well Milled,Cebu,32.44
+2012-04,2012,April,Well Milled,Cebu,32.2
+2012-05,2012,May,Well Milled,Cebu,32.3
+2012-06,2012,June,Well Milled,Cebu,32.4
+2012-07,2012,July,Well Milled,Cebu,32.3
+2012-08,2012,August,Well Milled,Cebu,32.0
+2012-09,2012,September,Well Milled,Cebu,32.0
+2012-10,2012,October,Well Milled,Cebu,31.9
+2012-11,2012,November,Well Milled,Cebu,32.0
+2012-12,2012,December,Well Milled,Cebu,32.0
+2013-01,2013,January,Well Milled,Cebu,32.0
+2013-02,2013,February,Well Milled,Cebu,32.7
+2013-03,2013,March,Well Milled,Cebu,33.0
+2013-04,2013,April,Well Milled,Cebu,33.0
+2013-05,2013,May,Well Milled,Cebu,33.0
+2013-06,2013,June,Well Milled,Cebu,33.6
+2013-07,2013,July,Well Milled,Cebu,35.6
+2013-08,2013,August,Well Milled,Cebu,36.72
+2013-09,2013,September,Well Milled,Cebu,36.35
+2013-10,2013,October,Well Milled,Cebu,36.5
+2013-11,2013,November,Well Milled,Cebu,37.6
+2013-12,2013,December,Well Milled,Cebu,38.75
+2014-01,2014,January,Well Milled,Cebu,38.0
+2014-02,2014,February,Well Milled,Cebu,38.0
+2014-03,2014,March,Well Milled,Cebu,38.6
+2014-04,2014,April,Well Milled,Cebu,39.45
+2014-05,2014,May,Well Milled,Cebu,39.24
+2014-06,2014,June,Well Milled,Cebu,39.55
+2014-07,2014,July,Well Milled,Cebu,40.16
+2014-08,2014,August,Well Milled,Cebu,40.35
+2014-09,2014,September,Well Milled,Cebu,40.4
+2014-10,2014,October,Well Milled,Cebu,40.2
+2014-11,2014,November,Well Milled,Cebu,40.1
+2014-12,2014,December,Well Milled,Cebu,40.18
+2015-01,2015,January,Well Milled,Cebu,40.16
+2015-02,2015,February,Well Milled,Cebu,39.93
+2015-03,2015,March,Well Milled,Cebu,39.8
+2015-04,2015,April,Well Milled,Cebu,39.6
+2015-05,2015,May,Well Milled,Cebu,39.43
+2015-06,2015,June,Well Milled,Cebu,39.22
+2015-07,2015,July,Well Milled,Cebu,38.53
+2015-08,2015,August,Well Milled,Cebu,38.42
+2015-09,2015,September,Well Milled,Cebu,38.38
+2015-10,2015,October,Well Milled,Cebu,38.4
+2015-11,2015,November,Well Milled,Cebu,38.13
+2015-12,2015,December,Well Milled,Cebu,37.51
+2016-01,2016,January,Well Milled,Cebu,37.4
+2016-02,2016,February,Well Milled,Cebu,37.49
+2016-03,2016,March,Well Milled,Cebu,37.44
+2016-04,2016,April,Well Milled,Cebu,36.63
+2016-05,2016,May,Well Milled,Cebu,37.04
+2016-06,2016,June,Well Milled,Cebu,37.35
+2016-07,2016,July,Well Milled,Cebu,37.8
+2016-08,2016,August,Well Milled,Cebu,37.7
+2016-09,2016,September,Well Milled,Cebu,37.7
+2016-10,2016,October,Well Milled,Cebu,37.69
+2016-11,2016,November,Well Milled,Cebu,37.84
+2016-12,2016,December,Well Milled,Cebu,37.95
+2017-01,2017,January,Well Milled,Cebu,38.0
+2017-02,2017,February,Well Milled,Cebu,38.03
+2017-03,2017,March,Well Milled,Cebu,38.03
+2017-04,2017,April,Well Milled,Cebu,37.95
+2017-05,2017,May,Well Milled,Cebu,37.94
+2017-06,2017,June,Well Milled,Cebu,37.89
+2017-07,2017,July,Well Milled,Cebu,37.91
+2017-08,2017,August,Well Milled,Cebu,37.88
+2017-09,2017,September,Well Milled,Cebu,38.1
+2017-10,2017,October,Well Milled,Cebu,37.9
+2017-11,2017,November,Well Milled,Cebu,38.13
+2017-12,2017,December,Well Milled,Cebu,38.15
+2018-01,2018,January,Well Milled,Cebu,37.98
+2018-02,2018,February,Well Milled,Cebu,37.95
+2018-03,2018,March,Well Milled,Cebu,38.0
+2018-04,2018,April,Well Milled,Cebu,37.89
+2018-05,2018,May,Well Milled,Cebu,38.49
+2018-06,2018,June,Well Milled,Cebu,40.78
+2018-07,2018,July,Well Milled,Cebu,43.03
+2018-08,2018,August,Well Milled,Cebu,43.6
+2018-09,2018,September,Well Milled,Cebu,45.83
+2018-10,2018,October,Well Milled,Cebu,45.43
+2018-11,2018,November,Well Milled,Cebu,44.55
+2018-12,2018,December,Well Milled,Cebu,44.3
+2019-01,2019,January,Well Milled,Cebu,44.33
+2019-02,2019,February,Well Milled,Cebu,44.28
+2019-03,2019,March,Well Milled,Cebu,43.65
+2019-04,2019,April,Well Milled,Cebu,43.3
+2019-05,2019,May,Well Milled,Cebu,41.9
+2019-06,2019,June,Well Milled,Cebu,41.7
+2019-07,2019,July,Well Milled,Cebu,41.7
+2019-08,2019,August,Well Milled,Cebu,41.53
+2019-09,2019,September,Well Milled,Cebu,41.6
+2019-10,2019,October,Well Milled,Cebu,41.83
+2019-12,2019,December,Well Milled,Cebu,41.66
+2020-01,2020,January,Well Milled,Cebu,41.5
+2020-03,2020,March,Well Milled,Cebu,41.28
+2020-04,2020,April,Well Milled,Cebu,41.8
+2020-05,2020,May,Well Milled,Cebu,42.2
+2020-06,2020,June,Well Milled,Cebu,42.58
+2020-07,2020,July,Well Milled,Cebu,43.4
+2020-08,2020,August,Well Milled,Cebu,43.7
+2020-09,2020,September,Well Milled,Cebu,43.78
+2020-10,2020,October,Well Milled,Cebu,43.7
+2020-11,2020,November,Well Milled,Cebu,43.6
+2020-12,2020,December,Well Milled,Cebu,44.05
+2021-01,2021,January,Well Milled,Cebu,43.8
+2021-07,2021,July,Well Milled,Cebu,39.95
+2021-08,2021,August,Well Milled,Cebu,39.88
+2021-09,2021,September,Well Milled,Cebu,40.36
+2021-10,2021,October,Well Milled,Cebu,40.25
+2021-11,2021,November,Well Milled,Cebu,40.48
+2021-12,2021,December,Well Milled,Cebu,40.65
+2022-01,2022,January,Well Milled,Cebu,41.38
+2022-02,2022,February,Well Milled,Cebu,41.56
+2022-03,2022,March,Well Milled,Cebu,41.65
+2022-04,2022,April,Well Milled,Cebu,41.65
+2022-05,2022,May,Well Milled,Cebu,41.76
+2022-06,2022,June,Well Milled,Cebu,41.75
+2022-07,2022,July,Well Milled,Cebu,41.8
+2022-08,2022,August,Well Milled,Cebu,43.16
+2022-09,2022,September,Well Milled,Cebu,41.9
+2022-10,2022,October,Well Milled,Cebu,41.9
+2022-11,2022,November,Well Milled,Cebu,41.96
+2022-12,2022,December,Well Milled,Cebu,41.9
+2023-01,2023,January,Well Milled,Cebu,42.88
+2023-02,2023,February,Well Milled,Cebu,42.59
+2023-03,2023,March,Well Milled,Cebu,43.32
+2023-04,2023,April,Well Milled,Cebu,44.03
+2023-05,2023,May,Well Milled,Cebu,44.03
+2023-06,2023,June,Well Milled,Cebu,44.04
+2023-07,2023,July,Well Milled,Cebu,44.67
+2023-08,2023,August,Well Milled,Cebu,48.78
+2023-09,2023,September,Well Milled,Cebu,51.47
+2023-10,2023,October,Well Milled,Cebu,53.14
+2023-11,2023,November,Well Milled,Cebu,57.83
+2023-12,2023,December,Well Milled,Cebu,58.09
+2024-01,2024,January,Well Milled,Cebu,57.66
+2024-02,2024,February,Well Milled,Cebu,57.36
+2024-03,2024,March,Well Milled,Cebu,56.13
+2024-04,2024,April,Well Milled,Cebu,55.25
+2024-05,2024,May,Well Milled,Cebu,54.77
+2024-06,2024,June,Well Milled,Cebu,54.64
+2024-07,2024,July,Well Milled,Cebu,53.3
+2024-08,2024,August,Well Milled,Cebu,53.06
+2024-09,2024,September,Well Milled,Cebu,53.06
+2024-10,2024,October,Well Milled,Cebu,53.0
+2024-11,2024,November,Well Milled,Cebu,52.96
+2024-12,2024,December,Well Milled,Cebu,53.08
+2025-01,2025,January,Well Milled,Cebu,53.02
+2025-02,2025,February,Well Milled,Cebu,52.96
+2025-03,2025,March,Well Milled,Cebu,51.06
+2025-04,2025,April,Well Milled,Cebu,47.68
+2025-05,2025,May,Well Milled,Cebu,46.96
+2025-06,2025,June,Well Milled,Cebu,46.8
+2025-07,2025,July,Well Milled,Cebu,46.3
+2025-08,2025,August,Well Milled,Cebu,44.83
+2025-09,2025,September,Well Milled,Cebu,44.7
+2025-10,2025,October,Well Milled,Cebu,44.71
+2025-11,2025,November,Well Milled,Cebu,47.81
+2025-12,2025,December,Well Milled,Cebu,50.1
+2026-01,2026,January,Well Milled,Cebu,51.66
+2026-02,2026,February,Well Milled,Cebu,57.63
+2026-03,2026,March,Well Milled,Cebu,61.81
+2026-04,2026,April,Well Milled,Cebu,60.55
+2026-05,2026,May,Well Milled,Cebu,53.28
+2026-06,2026,June,Well Milled,Cebu,51.31
+2026-07,2026,July,Well Milled,Cebu,50.94
+2011-01,2011,January,Premium,Cebu,38.0
+2011-02,2011,February,Premium,Cebu,38.0
+2011-03,2011,March,Premium,Cebu,38.0
+2011-04,2011,April,Premium,Cebu,38.0
+2011-05,2011,May,Premium,Cebu,38.0
+2011-06,2011,June,Premium,Cebu,38.0
+2011-07,2011,July,Premium,Cebu,38.0
+2011-08,2011,August,Premium,Cebu,38.0
+2011-09,2011,September,Premium,Cebu,38.0
+2011-10,2011,October,Premium,Cebu,38.0
+2011-11,2011,November,Premium,Cebu,38.9
+2011-12,2011,December,Premium,Cebu,39.2
+2012-01,2012,January,Premium,Cebu,39.2
+2012-02,2012,February,Premium,Cebu,39.2
+2012-03,2012,March,Premium,Cebu,39.2
+2012-04,2012,April,Premium,Cebu,39.2
+2012-05,2012,May,Premium,Cebu,39.2
+2012-06,2012,June,Premium,Cebu,39.2
+2012-07,2012,July,Premium,Cebu,36.6
+2012-08,2012,August,Premium,Cebu,35.9
+2012-09,2012,September,Premium,Cebu,36.0
+2012-10,2012,October,Premium,Cebu,35.4
+2012-11,2012,November,Premium,Cebu,35.4
+2012-12,2012,December,Premium,Cebu,35.4
+2013-01,2013,January,Premium,Cebu,35.25
+2013-02,2013,February,Premium,Cebu,35.35
+2013-03,2013,March,Premium,Cebu,35.4
+2013-04,2013,April,Premium,Cebu,35.4
+2013-05,2013,May,Premium,Cebu,36.0
+2013-06,2013,June,Premium,Cebu,36.32
+2013-07,2013,July,Premium,Cebu,37.6
+2013-08,2013,August,Premium,Cebu,38.12
+2013-09,2013,September,Premium,Cebu,37.9
+2013-10,2013,October,Premium,Cebu,37.75
+2013-11,2013,November,Premium,Cebu,39.64
+2013-12,2013,December,Premium,Cebu,41.0
+2014-01,2014,January,Premium,Cebu,40.25
+2014-02,2014,February,Premium,Cebu,40.5
+2014-03,2014,March,Premium,Cebu,41.04
+2014-04,2014,April,Premium,Cebu,41.55
+2014-05,2014,May,Premium,Cebu,42.0
+2014-06,2014,June,Premium,Cebu,42.75
+2014-07,2014,July,Premium,Cebu,44.46
+2014-08,2014,August,Premium,Cebu,44.7
+2014-09,2014,September,Premium,Cebu,44.49
+2014-10,2014,October,Premium,Cebu,44.54
+2014-11,2014,November,Premium,Cebu,43.88
+2014-12,2014,December,Premium,Cebu,43.88
+2015-01,2015,January,Premium,Cebu,43.96
+2015-02,2015,February,Premium,Cebu,43.83
+2015-03,2015,March,Premium,Cebu,43.64
+2015-04,2015,April,Premium,Cebu,43.67
+2015-05,2015,May,Premium,Cebu,43.13
+2015-06,2015,June,Premium,Cebu,42.93
+2015-07,2015,July,Premium,Cebu,42.93
+2015-08,2015,August,Premium,Cebu,43.11
+2015-09,2015,September,Premium,Cebu,43.08
+2015-10,2015,October,Premium,Cebu,42.85
+2015-11,2015,November,Premium,Cebu,43.35
+2015-12,2015,December,Premium,Cebu,42.73
+2016-01,2016,January,Premium,Cebu,42.58
+2016-02,2016,February,Premium,Cebu,42.16
+2016-03,2016,March,Premium,Cebu,42.38
+2016-04,2016,April,Premium,Cebu,39.65
+2016-05,2016,May,Premium,Cebu,40.96
+2016-06,2016,June,Premium,Cebu,41.48
+2016-07,2016,July,Premium,Cebu,41.47
+2016-08,2016,August,Premium,Cebu,41.53
+2016-09,2016,September,Premium,Cebu,41.65
+2016-10,2016,October,Premium,Cebu,41.73
+2016-11,2016,November,Premium,Cebu,41.73
+2016-12,2016,December,Premium,Cebu,41.78
+2017-01,2017,January,Premium,Cebu,41.82
+2017-02,2017,February,Premium,Cebu,41.8
+2017-03,2017,March,Premium,Cebu,41.68
+2017-04,2017,April,Premium,Cebu,41.48
+2017-05,2017,May,Premium,Cebu,41.42
+2017-06,2017,June,Premium,Cebu,41.36
+2017-07,2017,July,Premium,Cebu,41.33
+2017-08,2017,August,Premium,Cebu,41.4
+2017-09,2017,September,Premium,Cebu,41.85
+2017-10,2017,October,Premium,Cebu,42.08
+2017-11,2017,November,Premium,Cebu,43.0
+2017-12,2017,December,Premium,Cebu,43.1
+2018-01,2018,January,Premium,Cebu,43.05
+2018-02,2018,February,Premium,Cebu,43.13
+2018-03,2018,March,Premium,Cebu,43.25
+2018-04,2018,April,Premium,Cebu,43.73
+2018-05,2018,May,Premium,Cebu,44.47
+2018-06,2018,June,Premium,Cebu,46.15
+2018-07,2018,July,Premium,Cebu,46.75
+2018-08,2018,August,Premium,Cebu,47.58
+2018-09,2018,September,Premium,Cebu,49.05
+2018-10,2018,October,Premium,Cebu,49.0
+2018-11,2018,November,Premium,Cebu,47.28
+2018-12,2018,December,Premium,Cebu,47.55
+2019-01,2019,January,Premium,Cebu,48.18
+2019-02,2019,February,Premium,Cebu,48.25
+2019-03,2019,March,Premium,Cebu,47.3
+2019-04,2019,April,Premium,Cebu,46.46
+2019-05,2019,May,Premium,Cebu,44.93
+2019-06,2019,June,Premium,Cebu,45.63
+2019-07,2019,July,Premium,Cebu,44.83
+2019-08,2019,August,Premium,Cebu,45.18
+2019-09,2019,September,Premium,Cebu,45.28
+2019-10,2019,October,Premium,Cebu,44.83
+2019-12,2019,December,Premium,Cebu,44.46
+2020-01,2020,January,Premium,Cebu,45.07
+2020-03,2020,March,Premium,Cebu,45.4
+2020-04,2020,April,Premium,Cebu,46.4
+2020-05,2020,May,Premium,Cebu,46.13
+2020-06,2020,June,Premium,Cebu,46.75
+2020-07,2020,July,Premium,Cebu,47.4
+2020-08,2020,August,Premium,Cebu,48.0
+2020-09,2020,September,Premium,Cebu,48.54
+2020-10,2020,October,Premium,Cebu,47.65
+2020-11,2020,November,Premium,Cebu,47.45
+2020-12,2020,December,Premium,Cebu,48.35
+2021-01,2021,January,Premium,Cebu,47.9
+2021-07,2021,July,Premium,Cebu,43.95
+2021-08,2021,August,Premium,Cebu,44.36
+2021-09,2021,September,Premium,Cebu,44.32
+2021-10,2021,October,Premium,Cebu,44.4
+2021-11,2021,November,Premium,Cebu,45.24
+2021-12,2021,December,Premium,Cebu,45.43
+2022-01,2022,January,Premium,Cebu,45.29
+2022-02,2022,February,Premium,Cebu,45.44
+2022-03,2022,March,Premium,Cebu,45.6
+2022-04,2022,April,Premium,Cebu,45.55
+2022-05,2022,May,Premium,Cebu,45.72
+2022-06,2022,June,Premium,Cebu,45.75
+2022-07,2022,July,Premium,Cebu,45.7
+2022-08,2022,August,Premium,Cebu,45.8
+2022-09,2022,September,Premium,Cebu,45.85
+2022-10,2022,October,Premium,Cebu,46.05
+2022-11,2022,November,Premium,Cebu,45.68
+2022-12,2022,December,Premium,Cebu,45.7
+2023-01,2023,January,Premium,Cebu,46.0
+2023-02,2023,February,Premium,Cebu,45.86
+2023-03,2023,March,Premium,Cebu,46.73
+2023-04,2023,April,Premium,Cebu,47.4
+2023-05,2023,May,Premium,Cebu,47.4
+2023-06,2023,June,Premium,Cebu,47.4
+2023-07,2023,July,Premium,Cebu,47.57
+2023-08,2023,August,Premium,Cebu,51.59
+2023-09,2023,September,Premium,Cebu,53.2
+2023-10,2023,October,Premium,Cebu,54.24
+2023-11,2023,November,Premium,Cebu,60.1
+2023-12,2023,December,Premium,Cebu,60.2
+2024-01,2024,January,Premium,Cebu,59.92
+2024-02,2024,February,Premium,Cebu,59.44
+2024-03,2024,March,Premium,Cebu,58.76
+2024-04,2024,April,Premium,Cebu,58.1
+2024-05,2024,May,Premium,Cebu,57.66
+2024-06,2024,June,Premium,Cebu,57.28
+2024-07,2024,July,Premium,Cebu,54.96
+2024-08,2024,August,Premium,Cebu,54.25
+2024-09,2024,September,Premium,Cebu,54.73
+2024-10,2024,October,Premium,Cebu,54.77
+2024-11,2024,November,Premium,Cebu,54.28
+2024-12,2024,December,Premium,Cebu,54.96
+2025-01,2025,January,Premium,Cebu,54.87
+2025-02,2025,February,Premium,Cebu,54.8
+2025-03,2025,March,Premium,Cebu,52.86
+2025-04,2025,April,Premium,Cebu,49.64
+2025-05,2025,May,Premium,Cebu,48.97
+2025-06,2025,June,Premium,Cebu,48.78
+2025-07,2025,July,Premium,Cebu,48.18
+2025-08,2025,August,Premium,Cebu,47.05
+2025-09,2025,September,Premium,Cebu,46.95
+2025-10,2025,October,Premium,Cebu,47.0
+2025-11,2025,November,Premium,Cebu,49.55
+2025-12,2025,December,Premium,Cebu,52.4
+2026-01,2026,January,Premium,Cebu,53.8
+2026-02,2026,February,Premium,Cebu,59.53
+2026-03,2026,March,Premium,Cebu,63.63
+2026-04,2026,April,Premium,Cebu,62.58
+2026-05,2026,May,Premium,Cebu,55.43
+2026-06,2026,June,Premium,Cebu,53.53
+2026-07,2026,July,Premium,Cebu,53.36
